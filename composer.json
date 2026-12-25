@@ -1,0 +1,52 @@
+{
+    "name": "creasitenet/metricoa-symfony",
+    "description": "Symfony SDK for Metricoa — track product events with a small, non-blocking client.",
+    "type": "symfony-bundle",
+    "license": "MIT",
+    "keywords": ["metricoa", "symfony", "analytics", "events"],
+    "homepage": "https://github.com/creasitenet/metricoa-symfony",
+    "authors": [
+        {
+            "name": "Edouard Boissel",
+            "homepage": "https://eboissel.net"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/creasitenet/metricoa-symfony/issues",
+        "source": "https://github.com/creasitenet/metricoa-symfony"
+    },
+    "require": {
+        "php": "^8.2",
+        "psr/log": "^3.0",
+        "symfony/config": "^7.0|^8.0",
+        "symfony/dependency-injection": "^7.0|^8.0",
+        "symfony/http-client": "^7.0|^8.0",
+        "symfony/http-kernel": "^7.0|^8.0",
+        "symfony/uid": "^7.0|^8.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Metricoa\\Symfony\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Metricoa\\Symfony\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "symfony": {
+            "bundles": [
+                "Metricoa\\Symfony\\MetricoaBundle"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
